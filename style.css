@@ -1,0 +1,8 @@
+:root{--p:#f1e9d6;--i:#2b2926;--o:#b5541f;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark}}
+body{margin:0;background:#4a4741;color:var(--i);font:16px 'Architects Daughter',cursive}
+#w{position:relative;max-width:960px;margin:auto}canvas{display:block;width:100%;background:var(--p)}
+#o{position:absolute;inset:0;background:var(--p);overflow:auto;padding:16px;text-align:center}
+#o[hidden]{display:none}h1{font-size:clamp(24px,6vw,56px);margin:4px}
+button{font:inherit;background:var(--p);color:var(--i);border:2px solid var(--i);border-radius:3px 9px 4px 8px;padding:6px 14px;margin:4px;cursor:pointer;touch-action:none;user-select:none}
+#t{display:flex;flex-wrap:wrap;justify-content:center;background:var(--p)}
