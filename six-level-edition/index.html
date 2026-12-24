@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glyph Chronograph</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="480" height="270"></canvas>
+  <div id="menu" class="screen">
+    <h1><span>GLYPH</span><span>CHRONOGRAPH</span></h1>
+    <nav>
+      <button data-act="new">Start New Game</button>
+      <button data-act="continue" id="continue">Continue</button>
+      <button data-act="settings">Settings</button>
+      <button data-act="controls">Controls</button>
+      <button data-act="exit">Exit Game</button>
+    </nav>
+    <small>Desktop keyboard and mouse</small>
+  </div>
+  <div id="hud" hidden>
+    <div class="tl"><div id="lvl"></div><div id="obj"></div></div>
+    <div class="tr"><div id="glyphs"></div><button data-act="pause">Pause</button></div>
+    <div class="bl"><div class="meter"><div id="fill"></div></div><div id="abil"></div></div>
+    <div class="br">A/D move · SPACE jump · E use<br>I bag · J journal · ESC pause</div>
+    <div id="prompt" hidden></div>
+  </div>
+  <div id="card" class="screen solid" hidden></div>
+  <div id="ending" class="screen solid" hidden></div>
+  <div id="exit" class="screen solid" hidden><h2>Time rests.</h2><p>Your progress is saved. You can close this tab.</p><button data-act="menu">Return to the temple</button></div>
+  <div id="modal" hidden></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/player.js"></script>
+<script src="js/chronograph.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/journal.js"></script>
+<script src="js/world.js"></script>
+<script src="js/puzzles.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
